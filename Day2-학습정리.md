@@ -31,3 +31,4 @@
 - 문서는 docs로 / 혹은 깃헙 wiki이용
 - switch문 공부!!!
 - template literal 익숙해지기!!!
+- arrow function => 익숙해지기
