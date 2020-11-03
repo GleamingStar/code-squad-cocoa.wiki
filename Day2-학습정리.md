@@ -22,6 +22,17 @@
 - debug 실습
     - breakpoint와 debugger;, call stack
     - 알아볼 것 -> breakpoint가 init()함수가 진행된 후에 멈추나 아니면 getCircle()선언 중에 멈추나?
+- 그룹 피어 세션
+    - Math.pow(arg0, arg1) = (arg0)
+    - 배열 VS 문자열
+         - 문자열의 길이가 너무 길어지면 에러도 가능
+         - 배열은 각 값의 인덱스도 남는다
+    - restParameter? es6? MDN!!!
+    - console.log() 안에서 쉼표도 사용 가능하다
+    - 템플릿 리터럴은 문자열의 형태로 반환-> object가 반환될 경우 JSON.stringify()로 강제 문자열 변환 가능
+    - let의 scope 이해 - block scope?
+    - Array.from()? MDN!!!!!
+    - 
 
 ## 해야할 것
 - 위 항목 물음표들 다 해결
