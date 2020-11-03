@@ -23,7 +23,8 @@
     - breakpoint와 debugger;, call stack
     - 알아볼 것 -> breakpoint가 init()함수가 진행된 후에 멈추나 아니면 getCircle()선언 중에 멈추나?
 - 그룹 피어 세션
-    - Math.pow(arg0, arg1) = (arg0)
+    - method(args0, args1 = args0) - args1이 없으면 args0으로 취급?
+    - Math.pow(args0, args1) = (arsg0)^args1
     - 배열 VS 문자열
          - 문자열의 길이가 너무 길어지면 에러도 가능
          - 배열은 각 값의 인덱스도 남는다
