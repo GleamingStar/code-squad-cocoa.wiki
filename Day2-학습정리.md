@@ -38,7 +38,7 @@
 ## 해야할 것
 - 위 항목 물음표들 다 해결
 - NodeJS 생활코딩 강의 마무리
-- NodeJS require import 공부
+- [NodeJS require import](https://medium.com/@chullino/require-exports-module-exports-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C%EB%A1%9C-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-1d024ec5aca3) 공부
 - 알고리즘 문제는 시간제한을 걸고 풀어야 한다
 - 문서는 docs로 / 혹은 깃헙 wiki이용
 - switch문 공부!!!
