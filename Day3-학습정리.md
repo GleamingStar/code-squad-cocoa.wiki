@@ -18,4 +18,7 @@
 - 정규표현식
     - 각 문자가 무엇을 의미하는지
 - 객체안의 객체의 id값? 구하는 법
-    - id? property? 각 요소의 이름 제대로 알기 
+    - id? property? 각 요소의 이름 제대로 알기
+- 생활코딩 Node.JS강의 마무리
+- Node.JS require, export 실습! 
+- arrow function 익숙해지기
