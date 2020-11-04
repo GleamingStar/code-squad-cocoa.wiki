@@ -15,6 +15,7 @@
 
 ## 해야할 것
 - 누더기같은 ArrayApp.js 다듬을 것
+    - misson2-4.js 크롱의 o.js를 export require써서 해보자
 - 정규표현식
     - 각 문자가 무엇을 의미하는지
 - 객체안의 객체의 id값? 구하는 법
