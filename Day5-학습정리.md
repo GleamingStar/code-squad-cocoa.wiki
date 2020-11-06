@@ -3,7 +3,7 @@
 ## 금일 내용
 - 백준 알고리즘 문제
 - reduce()
-- [iterator와 iterable](https://jeong-pro.tistory.com/121)
+- [iterator와 iterable](https://jeong-pro.tistory.com/121), [MDN](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Iterators_and_Generators)
     - for in이 속성의 이름을 통해 돈다면(return index), for of는 속성의 값을 통해 돈다(return value)
     -> 배열에서 for in문을 지양하자
     - 반복 가능한 객체 : 배열, map, set, 인수 객체 등
