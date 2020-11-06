@@ -22,4 +22,4 @@
 - Object.values() / keys()
 - 반복문에서의 continue
 - Beemo님의 2-4 2-5 분석
-- 1031스터디 todoapp setTimeout쓸 때 왜 바인드 안하면 에러났을까? 내부함수인가? 내부함수에서 호출하면 this가 윈도우에 걸리니까?
+- 1031스터디 todoapp setTimeout쓸 때 왜 바인드 안하면 에러났을까? 내부함수인가? 내부함수에서 호출하면 this가 윈도우에 걸리니까? 커링? curry()??
