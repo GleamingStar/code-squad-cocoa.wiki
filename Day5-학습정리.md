@@ -4,6 +4,14 @@
 - 백준 알고리즘 문제
 - reduce()
 - [iterator와 iterable](https://jeong-pro.tistory.com/121)
+    - for in이 속성의 이름을 통해 돈다면(return index), for of는 속성의 값을 통해 돈다(return value)
+    -> 배열에서 for in문을 지양하자
+    - 반복 가능한 객체 : 배열, map, set, 인수 객체 등
+- [rest parameter](answerArray.length === number * person)
+    - arguments 객체
+        - 유사배열객체 : iterable, length값을 알 수 있음, 배열의 메서드 사용 불가, arrow function 불가
+    - rest 객체? 배열
+        - 배열, Spread 연산자(...)조심!, 항상 마지막 파라미터로 받아야 함
 
 ## 미흡점? 알아야할 것?
 - require('fs') fs분석 + readline
