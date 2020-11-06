@@ -14,7 +14,7 @@
         - 배열, Spread 연산자(...)조심!, 항상 마지막 파라미터로 받아야 함
 
 ## 미흡점? 알아야할 것?
-- require('fs') fs분석 + readline
+- require('fs') [fs](https://opentutorials.org/module/938/7373) + readline
 - process.stdin/stdout
 - sort()
 - 람다표현식?
