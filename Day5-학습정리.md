@@ -23,3 +23,4 @@
 - 반복문에서의 continue
 - Beemo님의 2-4 2-5 분석
 - 1031스터디 todoapp setTimeout쓸 때 왜 바인드 안하면 에러났을까? 내부함수인가? 메소드인데도 함수 실행안의 함수니까 내부함수로치나? 내부함수에서 호출하면 this가 윈도우에 걸리니까? 커링? curry()??
+    - arrow function의 lexical scope를 이용해서 바인딩 없이 쓰는 방법이 없을까? 메소드선언을 할 때 arrow function으로 하더라도 지금도 메소드로 선언했으니 별 차이 없지않을까? 불러오면 한 쪽은 아무튼 함수지만 한쪽은 arrowfunction함수니까 바인딩이 되나?그래도 상위객체가 settimeout의 window객체 아냐? settimeout-TodoApp-showstatus니까 todoapp으로 걸리나?
