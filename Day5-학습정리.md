@@ -7,7 +7,7 @@
     - for in이 속성의 이름을 통해 돈다면(return index), for of는 속성의 값을 통해 돈다(return value)
     -> 배열에서 for in문을 지양하자
     - 반복 가능한 객체 : 배열, map, set, 인수 객체 등
-- [rest parameter](answerArray.length === number * person)
+- rest parameter
     - arguments 객체
         - 유사배열객체 : iterable, length값을 알 수 있음, 배열의 메서드 사용 불가, arrow function 불가
     - rest 객체? 배열
