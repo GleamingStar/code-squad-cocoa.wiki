@@ -5,7 +5,7 @@
 - https://velog.io/@aaronddy/JavaScript-object3 object에 key값과 변수 key
 - Map / HashMap ????????
 
-## 미흡사항
+## 개선사항? 모르는 것? 해야 할 것?
 - node란?
 - linked list??
 - 선형탐사??
