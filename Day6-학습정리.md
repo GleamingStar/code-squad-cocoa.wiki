@@ -4,6 +4,7 @@
 - delete
 - https://velog.io/@aaronddy/JavaScript-object3 object에 key값과 변수 key
 - Map / HashMap ????????
+- [커밋 컨벤션](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
 
 ## 개선사항? 모르는 것? 해야 할 것?
 - node란?
