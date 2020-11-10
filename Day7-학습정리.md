@@ -25,6 +25,7 @@
 
 - linked list!!!!!!!!!!!!!!!
     - 2차원 배열? arraylist? nextnode? chaining?
+    - [egoing 생활코딩 강의](https://www.opentutorials.org/module/1335/8821)
 - VScode addon prettier? 뭘까?
 - findnode() 메서드
 - 해시맵 resize 구현할 방법
