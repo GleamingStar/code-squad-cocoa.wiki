@@ -7,7 +7,7 @@
     - iteration을 안 돌리고도 값 탐색이 가능
     - 다른 자료구조(정렬 따위의)의 시간복잡도는 어떨까
     - JS의 object는 배열처럼 처리되는데 map은 다르다. 그러면서도 별 차이가 없다고하신다??
-        - map vs object performance test
+        - map vs object performance test [참고](https://medium.com/@wdjty326/javascript-es6-map-vs-object-performance-%EB%B9%84%EA%B5%90-7f98e30bf6c8)
     - Hashmap 의외의 곳에서 충돌방지 알고리즘을 쓸 곳은 어디가 있을까?
 
 - OOP / ES Classes
