@@ -11,3 +11,4 @@
 ## 미흡사항
 - empty item인 element엔 map따위가 안돌던데 어떻게 대처하면 좋을까
 - 배열선언 new Array(length)말고 어떤 방법이 있을까
+- try catch throw finally 다시 볼 것
