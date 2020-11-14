@@ -8,6 +8,7 @@
     - ESLint, CSSLint ,JSLint등
 - VSC 단축키 [1](https://velog.io/@headkio/%EC%9E%90%EC%A3%BC-%EC%93%B0%EB%8A%94-VSC-%EB%8B%A8%EC%B6%95%ED%82%A4) [2](https://reference-m1.tistory.com/243)
 - [제어 흐름과 에러 처리](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Control_flow_and_error_handling) try catch throw
+- let { type, value } = v -> { type : v.type, value = v.value } (Young 코드)
 ## 미흡사항
 - empty item인 element엔 map따위가 안돌던데 어떻게 대처하면 좋을까
 - 배열선언 new Array(length)말고 어떤 방법이 있을까
