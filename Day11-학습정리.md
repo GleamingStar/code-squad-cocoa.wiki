@@ -3,11 +3,12 @@
 ## 금일 학습 내용
 - 디자인 패턴
     - MVC
-        - Model : Data를 다룸(추가, 삭제 따위)
-        - View : DOM을 조작(비즈니스 로직 X)
+        - Model : Data를 처리
+        - View : DOM을 조작 (비즈니스 로직 X)
         - Controller : 둘을 조합하여 조작
     - MVP, MVVM, observer...
     - JS에 국한된 게 아닌 프로그래밍 전반에 적용
+- bind(), call(), apply()
 - HTML, CSS, DOM, Event
     - https://codepen.io/gleamingstar/pen/NWrJGzW
 - VSCode Addon Live Server
