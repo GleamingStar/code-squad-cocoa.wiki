@@ -8,7 +8,6 @@
         - Controller : 둘을 조합하여 조작
     - MVP, MVVM, observer...
     - JS에 국한된 게 아닌 프로그래밍 전반에 적용
-- bind(), call(), apply()
 - HTML, CSS, DOM, Event
     - https://codepen.io/gleamingstar/pen/NWrJGzW
 - VSCode Addon Live Server
