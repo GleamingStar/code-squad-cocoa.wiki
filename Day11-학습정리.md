@@ -13,7 +13,7 @@
 - VSCode Addon Live Server
 - Lucas Crong 강의
     - VSC
-        - Emmet / div#id, ul>li*5 input:text*2....
+        - Emmet / div#id, ul>li\*5 input:text*2....
     - npm Live Server
     - reset.css / * {}
     - self closing tag
@@ -32,3 +32,4 @@
 - CSS 세로정렬
 - CSS 이미지 크기 맞춤
 - 생활코딩 및 Lucas CSS강의
+- 생활코딩 Node.JS 강의 마무리
