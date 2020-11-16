@@ -13,7 +13,7 @@
 - VSCode Addon Live Server
 - Lucas Crong 강의
     - VSC
-        - Emmet / div#id, input:text*2....
+        - Emmet / div#id, ul>li*5 input:text*2....
     - npm Live Server
     - reset.css / * {}
     - self closing tag
