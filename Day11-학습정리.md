@@ -11,6 +11,20 @@
 - HTML, CSS, DOM, Event
     - https://codepen.io/gleamingstar/pen/NWrJGzW
 - VSCode Addon Live Server
+- Lucas Crong 강의
+    - VSC
+        - Emmet / div#id, input:text*2....
+    - npm Live Server
+    - reset.css / * {}
+    - self closing tag
+    - rem / em
+    - Sketch (디자인 툴)
+    - display:flex?
+    - margin : 0px auto
+    - CSS 선택자 input[type="submit"]
+    - 개발자도구
+        - element로 즉석에서 CSS 시험 가능
+        - source에서 수정 가능
 
 ## 미흡사항
 - Node.JS의 Eventemitter ??
