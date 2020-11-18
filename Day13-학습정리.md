@@ -11,4 +11,6 @@
 - margin, border...
 - reset.css
 - MVC 역할 분담
+- HTML 자동 줄바꿈
+- editBoxEvent() 트리거로 쓸 아이콘?
 - [svg](https://opentutorials.org/course/2418/13666)? vector, bitmap??
