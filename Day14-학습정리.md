@@ -26,16 +26,15 @@
         - destructuring : {prop}
         - rest parameter : ...arr (spread operator 조심!)
     - 유틸리티 함수 : 나만의 라이브러리를 만들어보자
-<pre>
-<code>
+```
 const _ = {
   $(selector, base = document) {
     return base.querySelector(selector)
   }
 }
 const input = _.$("#input");
-</code>
-</pre>
+```
+
 - alert = 낡음
     - 클로저 변수 ([Dico의 코드, 113번째 줄](https://github.com/ha3158987/CodeSquad-Cocoa/blob/master/daily_mission/20.11.16/class.js)), 스코프 체이닝
 - 브라우저 호환성 [can i use.com](https://caniuse.com/)
