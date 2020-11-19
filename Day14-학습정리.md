@@ -50,6 +50,8 @@ const input = _.$("#input");
     - 출제율 100%!
 - 깃헙 commit 본문도 -* feat : 이런 식으로 분리할 것
 - study/숫자야구게임.js 리팩토링 - 들여쓰기 줄이기
+- todo.js 유틸함수 _ 라이브러리화 시도하기
+- git commit --amend & vim에디터 조작법
 
 
 
