@@ -12,5 +12,6 @@
 
 ## 개선 사항
 - async, await
+- promise, then
 - underscore.js, Lo-Dash
 - CSS 세로정렬
